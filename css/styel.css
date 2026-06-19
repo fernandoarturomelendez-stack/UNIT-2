@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(270deg, #0f0b36 0.000%, #031247 25.000%, #001e57 50.000%, #002d67 75.000%, #093f76 100.000%);
+    font-family: "Black Ops One", sans-serif;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    border: 2px solid lightgrey;
+    border-radius: 10px;
+    padding: 30px;
+    width: 50%;
+    height: 250px;
+    background: linear-gradient(90deg, #ffffff 0.000%, #e7ffff 16.667%, #cdfcff 33.333%, #b5e9f4 50.000%, #a3d7db 66.667%, #9ac6c5 83.333%, #9bb8b4 100.000%);
+}
+
+.items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 50px;
+    gap: 25px;
+}
+
+.items p {
+    border: 2px solid #000;
+    background: linear-gradient(225deg, #000040 0.000%, #001154 25.000%, #002671 50.000%, #003f96 75.000%, #005dc3 100.000%);    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.question {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    font-size: 1.1rem;
+    color: black;
+}
+
+.question input {
+    font-size: 0.9rem;
+    text-align: center;
+    color: #000;
+    font-family: "Black Ops One",sans-serif;
+}
+
+.buttons-group {
+    margin-top: 30px;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+
+.btn {
+    border-radius: 0.4em;
+    font-size: 14px;
+    font-family: "Black Ops One", sans-serif;
+    padding: 0.6em 2em;
+    border-color: black solid 3px;
+    background: linear-gradient(225deg, #e7f2f2 0.000%, #e7f2f2 20.000%, #aae9f4 calc(20.000% + 1px), #aae9f4 40.000%, #69d7ec calc(40.000% + 1px), #69d7ec 60.000%, #2fbcdb calc(60.000% + 1px), #2fbcdb 80.000%, #019ac1 calc(80.000% + 1px) 100.000%);    box-shadow: 0.1em 0.1em;
+    cursor: pointer;
+    margin-top: 4px;
+} 
+
+.btn:hover {
+    transform: translate(-0.05em, -0.05em);
+    box-shadow: 0.15em 0.15em;
+    color: white;
+}
